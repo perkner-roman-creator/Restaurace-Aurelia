@@ -1,0 +1,14 @@
+# robots.txt for Restaurace Aurelia
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://aurelia.cz/sitemap.xml
+
+# Disallow admin areas (if any in future)
+Disallow: /admin/
+Disallow: /private/
+
+# Crawl-delay for politeness
+Crawl-delay: 1

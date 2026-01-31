@@ -1,0 +1,1663 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="description" content="Restaurace Aurelia v srdci Prahy. Poctivá kuchyně, denní menu, rezervace online." />
+  <meta name="keywords" content="restaurace most, hrad hněvín, moderní kuchyně most, denní menu most, rezervace restaurace, restaurace s výhledem most" />
+  <meta name="author" content="Restaurace Aurelia" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aurelia.cz/" />
+  <meta property="og:title" content="Restaurace Aurelia | Menu • Rezervace • Kontakt" />
+  <meta property="og:description" content="Restaurace Aurelia v srdci Prahy. Denní menu, rezervace online." />
+  <meta property="og:image" content="https://aurelia.cz/images/og-image.jpg" />
+  <meta property="og:locale" content="cs_CZ" />
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://aurelia.cz/" />
+  <meta name="twitter:title" content="Restaurace Aurelia | Menu • Rezervace • Kontakt" />
+  <meta name="twitter:description" content="Restaurace Aurelia v srdci Prahy. Denní menu, rezervace online." />
+  <meta name="twitter:image" content="https://aurelia.cz/images/og-image.jpg" />
+
+  <title>Restaurace Aurelia | Menu • Rezervace • Kontakt</title>
+
+  <meta name="theme-color" content="#0b0d10" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  
+  <!-- Preconnect to external domains -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+
+  <!-- Restaurant schema (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Restaurace Aurelia",
+    "telephone": "+420777123456",
+    "email": "info@aurelia.cz",
+    "url": "https://aurelia.cz",
+    "servesCuisine": ["Moderní evropská", "Italská"],
+    "priceRange": "$$",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "326",
+      "ratingCount": "326"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Hradní 577",
+      "addressLocality": "Most",
+      "postalCode": "434 01",
+      "addressCountry": "CZ"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "11:00", "closes": "22:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "12:00", "closes": "23:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "21:00" }
+    ],
+    "menu": "https://aurelia.cz#menu",
+    "reservationUrl": "https://aurelia.cz#reservationForm"
+  }
+  </script>
+
+  <link rel="stylesheet" href="styles.css?v=2025013101" />
+  
+  <!-- Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX', {
+      'anonymize_ip': true,
+      'cookie_flags': 'SameSite=None;Secure'
+    });
+  </script>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header" id="home">
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="Domů" data-aria-label-cs="Domů" data-aria-label-en="Home">
+        <span class="brand__mark">A</span>
+        <div class="brand__text">
+          <strong>AURELIA</strong>
+          <small>
+            <span data-lang="cs">Moderní kuchyně • Vína • Dezerty</span>
+            <span data-lang="en" style="display:none;">Modern cuisine • Wines • Desserts</span>
+          </small>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Hlavní navigace" data-aria-label-cs="Hlavní navigace" data-aria-label-en="Main navigation">
+        <button class="nav__toggle" id="navToggle" aria-label="Otevřít menu" aria-expanded="false" data-aria-label-cs="Otevřít menu" data-aria-label-en="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav__list" id="navList">
+          <li><a href="#o-nas" data-lang="cs">O nás</a><a href="#o-nas" data-lang="en" style="display:none;">About Us</a></li>
+          <li><a href="#menu" data-lang="cs">Menu</a><a href="#menu" data-lang="en" style="display:none;">Menu</a></li>
+          <li><a href="#denni" data-lang="cs">Denní nabídka</a><a href="#denni" data-lang="en" style="display:none;">Daily Offer</a></li>
+          <li><a href="#galerie" data-lang="cs">Galerie</a><a href="#galerie" data-lang="en" style="display:none;">Gallery</a></li>
+          <li><a href="#recenze" data-lang="cs">Recenze</a><a href="#recenze" data-lang="en" style="display:none;">Reviews</a></li>
+          <li><a href="#faq" data-lang="cs">FAQ</a><a href="#faq" data-lang="en" style="display:none;">FAQ</a></li>
+          <li><a class="nav__cta" href="#rezervace" data-lang="cs">Rezervace</a><a class="nav__cta" href="#rezervace" data-lang="en" style="display:none;">Reservation</a></li>
+          <li><a href="#kontakt" data-lang="cs">Kontakt</a><a href="#kontakt" data-lang="en" style="display:none;">Contact</a></li>
+        </ul>
+
+        <div class="nav__lang">
+          <button id="langToggle" class="lang-btn" aria-label="Přepnout jazyk" data-aria-label-cs="Přepnout jazyk" data-aria-label-en="Switch language">
+            <span class="lang-btn__current">CZ</span>
+            <span class="lang-btn__divider">|</span>
+            <span class="lang-btn__alt">EN</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" aria-label="Úvod" data-aria-label-cs="Úvod" data-aria-label-en="Introduction">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="badge">
+          <span data-lang="cs">🍽️ Sezónní menu • Čerstvé suroviny • Skvělá atmosféra</span>
+          <span data-lang="en" style="display:none;">🍽️ Seasonal menu • Fresh ingredients • Great atmosphere</span>
+        </p>
+        <h1>
+          <span data-lang="cs">Poctivá kuchyně<br>na Hradu Hněvín</span>
+          <span data-lang="en" style="display:none;">Honest cuisine<br>at Hněvín Castle</span>
+        </h1>
+        <p class="lead">
+          <span data-lang="cs">Vítej v Aurelii. Vaříme z čerstvých surovin, nabízime denní menu, výberová vína
+          a příjemné prostředí s nádherným výhledem na Most.</span>
+          <span data-lang="en" style="display:none;">Welcome to Aurelia. We cook with fresh ingredients, offer a daily menu, selected wines,
+          and a pleasant atmosphere with a beautiful view of Most.</span>
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#reservationForm">
+            <span data-lang="cs">Rezervujte si stůl během 30 sekund</span>
+            <span data-lang="en" style="display:none;">Reserve a table in 30 seconds</span>
+          </a>
+          <a class="btn btn--ghost" href="#menu">
+            <span data-lang="cs">Zobrazit menu</span>
+            <span data-lang="en" style="display:none;">View menu</span>
+          </a>
+        </div>
+
+        <div class="hero__facts">
+          <div class="fact">
+            <strong>🌟 4.8/5</strong>
+            <span>
+              <span data-lang="cs">326 hodnocení na Google</span>
+              <span data-lang="en" style="display:none;">326 reviews on Google</span>
+            </span>
+          </div>
+          <div class="fact">
+            <strong>📍 12:00–22:00</strong>
+            <span>
+              <span data-lang="cs">Otevřeno denní</span>
+              <span data-lang="en" style="display:none;">Open daily</span>
+            </span>
+          </div>
+          <div class="fact">
+            <strong>🚗 5 min</strong>
+            <span>
+              <span data-lang="cs">Z centra Mostu</span>
+              <span data-lang="en" style="display:none;">From Most city center</span>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__card" role="img" aria-label="Fotka restaurace" data-aria-label-cs="Fotka restaurace" data-aria-label-en="Restaurant photo">
+        <div class="hero__slideshow">
+          <div class="hero__slide hero__slide--active"></div>
+          <div class="hero__slide"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="o-nas">
+    <div class="container">
+      <div class="grid3">
+        <article class="card">
+          <h3>
+            <span data-lang="cs">Čerstvé suroviny</span>
+            <span data-lang="en" style="display:none;">Fresh ingredients</span>
+          </h3>
+          <p>
+            <span data-lang="cs">Spolupracujeme s lokálními dodavateli a měníme nabídku podle sezóny. Jen to nejlepší na vašem stole.</span>
+            <span data-lang="en" style="display:none;">We work with local suppliers and change the menu by season. Only the best on your table.</span>
+          </p>
+        </article>
+        <article class="card">
+          <h3>
+            <span data-lang="cs">Vína a párování</span>
+            <span data-lang="en" style="display:none;">Wines & pairing</span>
+          </h3>
+          <p>
+            <span data-lang="cs">Vybereme víno k jídlu i podle preferencí. Nabízíme i rozlévaná vína z nejlepších vinic.</span>
+            <span data-lang="en" style="display:none;">We’ll pair wine with your meal based on your preferences. We also offer great wines by the glass.</span>
+          </p>
+        </article>
+        <article class="card">
+          <h3>
+            <span data-lang="cs">Akce a oslavy</span>
+            <span data-lang="en" style="display:none;">Events & celebrations</span>
+          </h3>
+          <p>
+            <span data-lang="cs">Rezervuj si část restaurace pro oslavu, firemní večeři nebo degustaci. Vše na míru.</span>
+            <span data-lang="en" style="display:none;">Book part of the restaurant for celebrations, business dinners, or tastings. Tailor‑made.</span>
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section class="section section--alt" id="menu">
+    <div class="container">
+      <div class="section__head">
+        <h2>
+          <span data-lang="cs">Menu</span>
+          <span data-lang="en" style="display:none;">Menu</span>
+        </h2>
+      </div>
+
+      <div class="menuTabs">
+        <button class="menuTab is-active" data-category="predkrmy">
+          <span data-lang="cs">Předkrmy</span>
+          <span data-lang="en" style="display:none;">Starters</span>
+        </button>
+        <button class="menuTab" data-category="hlavni">
+          <span data-lang="cs">Hlavní jídla</span>
+          <span data-lang="en" style="display:none;">Main courses</span>
+        </button>
+        <button class="menuTab" data-category="pasta">
+          <span data-lang="cs">Těstoviny</span>
+          <span data-lang="en" style="display:none;">Pasta</span>
+        </button>
+        <button class="menuTab" data-category="dezerty">
+          <span data-lang="cs">Dezerty</span>
+          <span data-lang="en" style="display:none;">Desserts</span>
+        </button>
+        <button class="menuTab" data-category="napoje">
+          <span data-lang="cs">Nápoje</span>
+          <span data-lang="en" style="display:none;">Drinks</span>
+        </button>
+      </div>
+
+      <div class="menuGrid" id="menuGrid">
+        <!-- Předkrmy -->
+        <article class="menuItem" data-category="predkrmy" data-tags="veg" data-name="Bruschetta s rajčaty a bazalkou" data-name-cs="Bruschetta s rajčaty a bazalkou" data-name-en="Bruschetta with tomatoes and basil">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Bruschetta</span>
+              <span data-lang="en" style="display:none;">Bruschetta</span>
+            </h3>
+            <span class="price">119 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Vege</span>
+              <span data-lang="en" style="display:none;">Veggie</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Grilovaný chléb, rajčata, bazalka, olivový olej, parmesan.</span>
+            <span data-lang="en" style="display:none;">Grilled bread, tomatoes, basil, olive oil, parmesan.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="predkrmy" data-tags="" data-name="Hovězí vývar s knedlíčky" data-name-cs="Hovězí vývar s knedlíčky" data-name-en="Beef broth with liver dumplings">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Hovězí vývar</span>
+              <span data-lang="en" style="display:none;">Beef broth</span>
+            </h3>
+            <span class="price">89 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Polévka</span>
+              <span data-lang="en" style="display:none;">Soup</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Silný vývar, játrové knedlíčky, zelenina, bylinky.</span>
+            <span data-lang="en" style="display:none;">Rich broth, liver dumplings, vegetables, herbs.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="predkrmy" data-tags="veg" data-name="Krém z pečené dýně" data-name-cs="Krém z pečené dýně" data-name-en="Roasted pumpkin soup">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Dýňový krém</span>
+              <span data-lang="en" style="display:none;">Pumpkin soup</span>
+            </h3>
+            <span class="price">95 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Polévka</span>
+              <span data-lang="en" style="display:none;">Soup</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Pečená dýně, kokos, chilli olej, pražená semínka.</span>
+            <span data-lang="en" style="display:none;">Roasted pumpkin, coconut, chili oil, toasted seeds.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="predkrmy" data-tags="chef" data-name="Tatarák z hovězího s topinkami" data-name-cs="Tatarák z hovězího s topinkami" data-name-en="Beef tartare with toast">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Hovězí tatarák</span>
+              <span data-lang="en" style="display:none;">Beef tartare</span>
+            </h3>
+            <span class="price">219 Kč</span>
+              <span class="tag">
+                <span data-lang="cs">Klasika</span>
+                <span data-lang="en" style="display:none;">Classic</span>
+              </span>
+          </div>
+          <p>
+            <span data-lang="cs">Hovězí svíčková, kapary, hořčice, česnek, 3× topinka.</span>
+            <span data-lang="en" style="display:none;">Beef tenderloin, capers, mustard, garlic, 3× toast.</span>
+          </p>
+        </article>
+
+        <!-- Hlavní -->
+        <article class="menuItem" data-category="hlavni" data-tags="chef" data-name="Hovězí líčka na víně s bramborovou kaší" data-name-cs="Hovězí líčka na víně s bramborovou kaší" data-name-en="Beef cheeks in wine with mashed potatoes">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Hovězí líčka na víně</span>
+              <span data-lang="en" style="display:none;">Beef cheeks in wine</span>
+            </h3>
+            <span class="price">329 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Nejlepší</span>
+              <span data-lang="en" style="display:none;">Best</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Pomalu tažená líčka, demi-glace, kaše, křupavá cibulka.</span>
+            <span data-lang="en" style="display:none;">Slow-braised cheeks, demi-glace, mash, crispy onions.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="hlavni" data-tags="gf" data-name="Losos na másle s citrónem a zeleninou" data-name-cs="Losos na másle s citrónem a zeleninou" data-name-en="Butter-basted salmon with lemon and vegetables">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Losos na másle</span>
+              <span data-lang="en" style="display:none;">Buttered salmon</span>
+            </h3>
+            <span class="price">319 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Bez lepku</span>
+              <span data-lang="en" style="display:none;">Gluten-free</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Filet z lososa, citrón, sezónní zelenina, bylinkové máslo.</span>
+            <span data-lang="en" style="display:none;">Salmon fillet, lemon, seasonal vegetables, herb butter.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="hlavni" data-tags="" data-name="Pečená kachna s červeným zelím" data-name-cs="Pečená kachna s červeným zelím" data-name-en="Roast duck with red cabbage">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Pečená kachna</span>
+              <span data-lang="en" style="display:none;">Roast duck</span>
+            </h3>
+            <span class="price">329 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Klasika</span>
+              <span data-lang="en" style="display:none;">Classic</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Kachna konfitovaná, červené zelí s jablky, bramborový knedlík.</span>
+            <span data-lang="en" style="display:none;">Confit duck, red cabbage with apples, potato dumpling.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="hlavni" data-tags="" data-name="Svíčková na smetaně s knedlíkem" data-name-cs="Svíčková na smetaně s knedlíkem" data-name-en="Sirloin in cream sauce with dumplings">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Svíčková na smetaně</span>
+              <span data-lang="en" style="display:none;">Sirloin in cream sauce</span>
+            </h3>
+            <span class="price">299 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Klasika</span>
+              <span data-lang="en" style="display:none;">Classic</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Hovězí svíčková, omáčka s kořenovou zeleninou, houskové knedlíky, brusinky.</span>
+            <span data-lang="en" style="display:none;">Beef sirloin, root-vegetable cream sauce, bread dumplings, cranberries.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="hlavni" data-tags="gf" data-name="Steak z tuňáka se sezamem" data-name-cs="Steak z tuňáka se sezamem" data-name-en="Tuna steak with sesame">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Steak z tuňáka</span>
+              <span data-lang="en" style="display:none;">Tuna steak</span>
+            </h3>
+            <span class="price">349 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Lehké</span>
+              <span data-lang="en" style="display:none;">Light</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Tuňák na grilu, sezam, limetková majonéza, listový salát.</span>
+            <span data-lang="en" style="display:none;">Grilled tuna, sesame, lime mayo, mixed greens.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="predkrmy" data-tags="veg" data-name="Sezonní salát s fetou" data-name-cs="Sezonní salát s fetou" data-name-en="Seasonal salad with feta">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Sezonní salát</span>
+              <span data-lang="en" style="display:none;">Seasonal salad</span>
+            </h3>
+            <span class="price">159 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Salát</span>
+              <span data-lang="en" style="display:none;">Salad</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Listy, pečená zelenina, feta, semínka, vinaigrette.</span>
+            <span data-lang="en" style="display:none;">Greens, roasted vegetables, feta, seeds, vinaigrette.</span>
+          </p>
+        </article>
+
+        <!-- Pasta -->
+        <article class="menuItem" data-category="pasta" data-tags="" data-name="Pasta Carbonara" data-name-cs="Pasta Carbonara" data-name-en="Pasta Carbonara">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Carbonara</span>
+              <span data-lang="en" style="display:none;">Carbonara</span>
+            </h3>
+            <span class="price">259 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Klasika</span>
+              <span data-lang="en" style="display:none;">Classic</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Guanciale/slanina, pecorino, vejce, pepř. (Bez smetany.)</span>
+            <span data-lang="en" style="display:none;">Guanciale/bacon, pecorino, eggs, pepper. (No cream.)</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="pasta" data-tags="spicy" data-name="Pasta s krevetami a chilli" data-name-cs="Pasta s krevetami a chilli" data-name-en="Shrimp pasta with chili">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Pasta s krevetami</span>
+              <span data-lang="en" style="display:none;">Shrimp pasta</span>
+            </h3>
+            <span class="price">289 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Pálivé</span>
+              <span data-lang="en" style="display:none;">Spicy</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Krevety, česnek, chilli, bílé víno, petržel, olivový olej.</span>
+            <span data-lang="en" style="display:none;">Shrimp, garlic, chili, white wine, parsley, olive oil.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="pasta" data-tags="veg" data-name="Pesto Genovese s parmazánem" data-name-cs="Pesto Genovese s parmazánem" data-name-en="Pesto Genovese with parmesan">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Pesto Genovese</span>
+              <span data-lang="en" style="display:none;">Pesto Genovese</span>
+            </h3>
+            <span class="price">249 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Vege</span>
+              <span data-lang="en" style="display:none;">Veggie</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Bazalkové pesto, pinie, parmazán, olivový olej.</span>
+            <span data-lang="en" style="display:none;">Basil pesto, pine nuts, parmesan, olive oil.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="pasta" data-tags="" data-name="Lasagne Bolognese" data-name-cs="Lasagne Bolognese" data-name-en="Lasagne Bolognese">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Lasagne Bolognese</span>
+              <span data-lang="en" style="display:none;">Lasagne Bolognese</span>
+            </h3>
+            <span class="price">269 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Pečené</span>
+              <span data-lang="en" style="display:none;">Baked</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Pomalu tažené ragú, bešamel, mozzarella, parmazán.</span>
+            <span data-lang="en" style="display:none;">Slow-cooked ragù, béchamel, mozzarella, parmesan.</span>
+          </p>
+        </article>
+
+        <!-- Dezerty -->
+        <article class="menuItem" data-category="dezerty" data-tags="" data-name="Tiramisu" data-name-cs="Tiramisu" data-name-en="Tiramisu">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Tiramisu</span>
+              <span data-lang="en" style="display:none;">Tiramisu</span>
+            </h3>
+            <span class="price">139 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Domácí</span>
+              <span data-lang="en" style="display:none;">Homemade</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Mascarpone, espresso, piškoty, kakao. Domácí.</span>
+            <span data-lang="en" style="display:none;">Mascarpone, espresso, ladyfingers, cocoa. Homemade.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="dezerty" data-tags="new" data-name="Cheesecake s lesním ovocem" data-name-cs="Cheesecake s lesním ovocem" data-name-en="Cheesecake with forest fruit">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Cheesecake</span>
+              <span data-lang="en" style="display:none;">Cheesecake</span>
+            </h3>
+            <span class="price">149 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Novinka</span>
+              <span data-lang="en" style="display:none;">New</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Krémový cheesecake, lesní ovoce, vanilka.</span>
+            <span data-lang="en" style="display:none;">Creamy cheesecake, forest fruits, vanilla.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="dezerty" data-tags="" data-name="Čokoládový fondant" data-name-cs="Čokoládový fondant" data-name-en="Chocolate fondant">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Čokoládový fondant</span>
+              <span data-lang="en" style="display:none;">Chocolate fondant</span>
+            </h3>
+            <span class="price">149 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Čokoláda</span>
+              <span data-lang="en" style="display:none;">Chocolate</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Tekutý střed, vanilková zmrzlina, pražené oříšky.</span>
+            <span data-lang="en" style="display:none;">Molten center, vanilla ice cream, toasted nuts.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="dezerty" data-tags="" data-name="Crème brûlée s vanilkou" data-name-cs="Crème brûlée s vanilkou" data-name-en="Crème brûlée with vanilla">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Crème brûlée</span>
+              <span data-lang="en" style="display:none;">Crème brûlée</span>
+            </h3>
+            <span class="price">139 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Sladká tečka</span>
+              <span data-lang="en" style="display:none;">Sweet finish</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Vanilkový krém, křupavá karamelová krusta.</span>
+            <span data-lang="en" style="display:none;">Vanilla custard, crisp caramel crust.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="dezerty" data-tags="" data-name="Smetanový dort s ovocem" data-name-cs="Smetanový dort s ovocem" data-name-en="Cream cake with fruit">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Smetanový dort</span>
+              <span data-lang="en" style="display:none;">Cream cake</span>
+            </h3>
+            <span class="price">159 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Domácí</span>
+              <span data-lang="en" style="display:none;">Homemade</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Lehký dort, smetana, čerstvé ovoce, kokos.</span>
+            <span data-lang="en" style="display:none;">Light cake, cream, fresh fruit, coconut.</span>
+          </p>
+        </article>
+
+        <!-- Nápoje -->
+        <article class="menuItem" data-category="napoje" data-tags="" data-name="Espresso" data-name-cs="Espresso" data-name-en="Espresso">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Espresso</span>
+              <span data-lang="en" style="display:none;">Espresso</span>
+            </h3>
+            <span class="price">59 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Káva</span>
+              <span data-lang="en" style="display:none;">Coffee</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Výběrová káva z lokální pražírny.</span>
+            <span data-lang="en" style="display:none;">Specialty coffee from a local roastery.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="napoje" data-tags="new" data-name="Domácí limonáda" data-name-cs="Domácí limonáda" data-name-en="Homemade lemonade">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Domácí limonáda</span>
+              <span data-lang="en" style="display:none;">Homemade lemonade</span>
+            </h3>
+            <span class="price">79 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Fresh</span>
+              <span data-lang="en" style="display:none;">Fresh</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Citrus / malina / bezinka, 0.4 l.</span>
+            <span data-lang="en" style="display:none;">Citrus / raspberry / elderflower, 0.4 l.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="napoje" data-tags="" data-name="Espresso tonic" data-name-cs="Espresso tonic" data-name-en="Espresso tonic">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Espresso tonic</span>
+              <span data-lang="en" style="display:none;">Espresso tonic</span>
+            </h3>
+            <span class="price">95 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Fresh</span>
+              <span data-lang="en" style="display:none;">Fresh</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Tonik, dvojité espresso, citrus.</span>
+            <span data-lang="en" style="display:none;">Tonic, double espresso, citrus.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="napoje" data-tags="" data-name="Flat white" data-name-cs="Flat white" data-name-en="Flat white">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Flat white</span>
+              <span data-lang="en" style="display:none;">Flat white</span>
+            </h3>
+            <span class="price">75 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Káva</span>
+              <span data-lang="en" style="display:none;">Coffee</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Espresso, horká mléka, pěna.</span>
+            <span data-lang="en" style="display:none;">Espresso, hot milk, foam.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="napoje" data-tags="" data-name="Cappuccino" data-name-cs="Cappuccino" data-name-en="Cappuccino">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Cappuccino</span>
+              <span data-lang="en" style="display:none;">Cappuccino</span>
+            </h3>
+            <span class="price">75 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Káva</span>
+              <span data-lang="en" style="display:none;">Coffee</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Espresso, horká mléka, kakaový prášek.</span>
+            <span data-lang="en" style="display:none;">Espresso, hot milk, cocoa powder.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="napoje" data-tags="" data-name="Iced latte" data-name-cs="Iced latte" data-name-en="Iced latte">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Iced latte</span>
+              <span data-lang="en" style="display:none;">Iced latte</span>
+            </h3>
+            <span class="price">85 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Chlazené</span>
+              <span data-lang="en" style="display:none;">Iced</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Espresso, chlazené mléko, led, vanilka.</span>
+            <span data-lang="en" style="display:none;">Espresso, chilled milk, ice, vanilla.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="napoje" data-tags="" data-name="Horká čokoláda" data-name-cs="Horká čokoláda" data-name-en="Hot chocolate">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Horká čokoláda</span>
+              <span data-lang="en" style="display:none;">Hot chocolate</span>
+            </h3>
+            <span class="price">89 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Teplý nápoj</span>
+              <span data-lang="en" style="display:none;">Hot drink</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Tmavá čokoláda, mléko, smetana, marcipán.</span>
+            <span data-lang="en" style="display:none;">Dark chocolate, milk, cream, marzipan.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="napoje" data-tags="" data-name="Čaj a byliny" data-name-cs="Čaj a byliny" data-name-en="Tea & herbs">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Čaj a byliny</span>
+              <span data-lang="en" style="display:none;">Tea & herbs</span>
+            </h3>
+            <span class="price">59 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Zdravě</span>
+              <span data-lang="en" style="display:none;">Healthy</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Výběr: zelený, černý, bylinný, matcha.</span>
+            <span data-lang="en" style="display:none;">Selection: green, black, herbal, matcha.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="napoje" data-tags="" data-name="Detox juice" data-name-cs="Detox juice" data-name-en="Detox juice">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Detox juice</span>
+              <span data-lang="en" style="display:none;">Detox juice</span>
+            </h3>
+            <span class="price">99 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Fresh</span>
+              <span data-lang="en" style="display:none;">Fresh</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Jablko, karotka, zázvor, citrus. Čerstvě lisovaný.</span>
+            <span data-lang="en" style="display:none;">Apple, carrot, ginger, citrus. Freshly pressed.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="napoje" data-tags="" data-name="Víno - bílé/červené" data-name-cs="Víno - bílé/červené" data-name-en="Wine – white/red">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Víno sklenice</span>
+              <span data-lang="en" style="display:none;">Wine by the glass</span>
+            </h3>
+            <span class="price">125 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Víno</span>
+              <span data-lang="en" style="display:none;">Wine</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Výběrová vína, sklenic se postupně mění.</span>
+            <span data-lang="en" style="display:none;">Selection of wines, by‑the‑glass options rotate.</span>
+          </p>
+        </article>
+
+        <article class="menuItem" data-category="napoje" data-tags="" data-name="Pivo" data-name-cs="Pivo" data-name-en="Beer">
+          <div class="menuItem__top">
+            <h3>
+              <span data-lang="cs">Pivo na čepu</span>
+              <span data-lang="en" style="display:none;">Draft beer</span>
+            </h3>
+            <span class="price">59 Kč</span>
+            <span class="tag">
+              <span data-lang="cs">Pivo</span>
+              <span data-lang="en" style="display:none;">Beer</span>
+            </span>
+          </div>
+          <p>
+            <span data-lang="cs">Rozhlasované světlé, desítka.</span>
+            <span data-lang="en" style="display:none;">Freshly tapped pale lager, 10°.</span>
+          </p>
+        </article>
+      </div>
+
+      <div class="note">
+        <strong>
+          <span data-lang="cs">Alergeny:</span>
+          <span data-lang="en" style="display:none;">Allergens:</span>
+        </strong>
+        <span data-lang="cs"> na vyžádání u obsluhy.</span>
+        <span data-lang="en" style="display:none;"> available on request from staff.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Daily offer -->
+  <section class="section" id="denni">
+    <div class="container">
+      <div class="section__head">
+        <h2>
+          <span data-lang="cs">Denní nabídka</span>
+          <span data-lang="en" style="display:none;">Daily offer</span>
+        </h2>
+      </div>
+
+      <div class="daily">
+        <div class="daily__left card">
+          <h3>
+            <span data-lang="cs">Polévka</span>
+            <span data-lang="en" style="display:none;">Soup</span>
+          </h3>
+          <div class="daily__item">
+            <span>
+              <span data-lang="cs">Krém z pečených rajčat</span>
+              <span data-lang="en" style="display:none;">Roasted tomato soup</span>
+            </span>
+            <span class="price">59 Kč</span>
+          </div>
+          <h3 class="mt">
+            <span data-lang="cs">Hlavní jídlo</span>
+            <span data-lang="en" style="display:none;">Main course</span>
+          </h3>
+          <div class="daily__item">
+            <span>
+              <span data-lang="cs">Kuřecí supreme, rýže, salát</span>
+              <span data-lang="en" style="display:none;">Chicken supreme, rice, salad</span>
+            </span>
+            <span class="price">149 Kč</span>
+          </div>
+          <div class="daily__item">
+            <span>
+              <span data-lang="cs">Veggie bowl, quinoa, hummus</span>
+              <span data-lang="en" style="display:none;">Veggie bowl, quinoa, hummus</span>
+            </span>
+            <span class="price">149 Kč</span>
+          </div>
+        </div>
+
+        <div class="daily__right card">
+          <h3>
+            <span data-lang="cs">Proč k nám na oběd?</span>
+            <span data-lang="en" style="display:none;">Why lunch with us?</span>
+          </h3>
+          <ul class="list">
+            <li>
+              <span data-lang="cs">Rychlá obsluha</span>
+              <span data-lang="en" style="display:none;">Fast service</span>
+            </li>
+            <li>
+              <span data-lang="cs">Možnost rezervace předem</span>
+              <span data-lang="en" style="display:none;">Reserve in advance</span>
+            </li>
+            <li>
+              <span data-lang="cs">Sezónní suroviny</span>
+              <span data-lang="en" style="display:none;">Seasonal ingredients</span>
+            </li>
+            <li>
+              <span data-lang="cs">Vegetariánská varianta každý den</span>
+              <span data-lang="en" style="display:none;">Vegetarian option every day</span>
+            </li>
+          </ul>
+          <a class="btn btn--primary mt" href="#reservationForm">
+            <span data-lang="cs">Rezervovat oběd</span>
+            <span data-lang="en" style="display:none;">Reserve lunch</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specials -->
+  <section class="section" id="specials">
+    <div class="container">
+      <div class="section__head">
+        <h2>
+          <span data-lang="cs">Speciály týdne</span>
+          <span data-lang="en" style="display:none;">Weekly specials</span>
+        </h2>
+      </div>
+      <div class="grid3">
+        <article class="card">
+          <h3>
+            <span data-lang="cs">Hřibové risotto s lanýžem</span>
+            <span data-lang="en" style="display:none;">Porcini risotto with truffle</span>
+          </h3>
+          <p>
+            <span data-lang="cs">Arborio, lesní houby, lanýžový olej, parmazán.</span>
+            <span data-lang="en" style="display:none;">Arborio, wild mushrooms, truffle oil, parmesan.</span>
+          </p>
+          <p><strong>319 Kč</strong></p>
+        </article>
+        <article class="card">
+          <h3>
+            <span data-lang="cs">Steak z tuňáka</span>
+            <span data-lang="en" style="display:none;">Tuna steak</span>
+          </h3>
+          <p>
+            <span data-lang="cs">Sezamová krusta, limetková majonéza, salát.</span>
+            <span data-lang="en" style="display:none;">Sesame crust, lime mayo, salad.</span>
+          </p>
+          <p><strong>359 Kč</strong></p>
+        </article>
+        <article class="card">
+          <h3>
+            <span data-lang="cs">Jehněčí kotletky</span>
+            <span data-lang="en" style="display:none;">Lamb chops</span>
+          </h3>
+          <p>
+            <span data-lang="cs">Ratatouille, bylinkový dip, pečené brambory.</span>
+            <span data-lang="en" style="display:none;">Ratatouille, herb dip, roasted potatoes.</span>
+          </p>
+          <p><strong>369 Kč</strong></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section section--alt" id="galerie">
+    <div class="container">
+      <div class="section__head">
+        <h2>
+          <span data-lang="cs">Galerie</span>
+          <span data-lang="en" style="display:none;">Gallery</span>
+        </h2>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <button class="gallery__img g4" data-src="images/Interier 1.png" loading="lazy" aria-label="Interiér 1" data-aria-label-cs="Interiér 1" data-aria-label-en="Interior 1"></button>
+        <button class="gallery__img g5" data-src="images/Interier 2.png" loading="lazy" aria-label="Interiér 2" data-aria-label-cs="Interiér 2" data-aria-label-en="Interior 2"></button>
+        <button class="gallery__img g6" data-src="images/Interier 3.png" loading="lazy" aria-label="Interiér 3" data-aria-label-cs="Interiér 3" data-aria-label-en="Interior 3"></button>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox__backdrop" data-close="true"></div>
+      <figure class="lightbox__panel" role="dialog" aria-modal="true" aria-label="Galerie" data-aria-label-cs="Galerie" data-aria-label-en="Gallery">
+        <button class="lightbox__close" type="button" data-close="true" aria-label="Zavřít" data-aria-label-cs="Zavřít" data-aria-label-en="Close">×</button>
+        <button class="lightbox__nav lightbox__nav--prev" type="button" id="lbPrev" aria-label="Předchozí" data-aria-label-cs="Předchozí" data-aria-label-en="Previous">‹</button>
+        <img class="lightbox__img" id="lbImg" alt="Fotografie z galerie" data-alt-cs="Fotografie z galerie" data-alt-en="Gallery photo">
+        <button class="lightbox__nav lightbox__nav--next" type="button" id="lbNext" aria-label="Další" data-aria-label-cs="Další" data-aria-label-en="Next">›</button>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Reviews / Recenze -->
+  <section class="section" id="recenze">
+    <div class="container">
+      <div class="section__head">
+        <h2>
+          <span data-lang="cs">Co si o nás myslí naši hosté</span>
+          <span data-lang="en" style="display:none;">What our guests say</span>
+        </h2>
+        <p class="subtitle">
+          <span data-lang="cs">Přečtěte si opravdové recenze od našich spokojených zákazníků</span>
+          <span data-lang="en" style="display:none;">Read real reviews from our happy customers</span>
+        </p>
+      </div>
+
+      <div class="reviews">
+        <article class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__rating">★★★★★</div>
+            <span class="review-card__author">Jan Novák</span>
+            <span class="review-card__date">
+              <span data-lang="cs">Leden 2025</span>
+              <span data-lang="en" style="display:none;">January 2025</span>
+            </span>
+          </div>
+          <p class="review-card__text">
+            <span data-lang="cs">"Skvělá atmosféra, vynikající jídlo a super personál. Určitě se vrátíme!"</span>
+            <span data-lang="en" style="display:none;">"Great atmosphere, excellent food, and amazing staff. We’ll be back for sure!"</span>
+          </p>
+          <div class="review-card__source">
+            <span data-lang="cs">Google Recenze</span>
+            <span data-lang="en" style="display:none;">Google Reviews</span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__rating">★★★★★</div>
+            <span class="review-card__author">Marie Příbramská</span>
+            <span class="review-card__date">
+              <span data-lang="cs">Prosinec 2024</span>
+              <span data-lang="en" style="display:none;">December 2024</span>
+            </span>
+          </div>
+          <p class="review-card__text">
+            <span data-lang="cs">"Nejlepší restaurace v Mostě! Čerstvé suroviny, chutné jídlo a příjemná obsluha."</span>
+            <span data-lang="en" style="display:none;">"Best restaurant in Most! Fresh ingredients, tasty food, and friendly service."</span>
+          </p>
+          <div class="review-card__source">
+            <span data-lang="cs">Google Recenze</span>
+            <span data-lang="en" style="display:none;">Google Reviews</span>
+          </div>
+        </article>
+
+        <article class="review-card">
+          <div class="review-card__header">
+            <div class="review-card__rating">★★★★☆</div>
+            <span class="review-card__author">Petr Svoboda</span>
+            <span class="review-card__date">
+              <span data-lang="cs">Listopad 2024</span>
+              <span data-lang="en" style="display:none;">November 2024</span>
+            </span>
+          </div>
+          <p class="review-card__text">
+            <span data-lang="cs">"Velmi dobrá kvalita za rozumnou cenu. Doporučuji každému!"</span>
+            <span data-lang="en" style="display:none;">"Very good quality for a fair price. I recommend it to everyone!"</span>
+          </p>
+          <div class="review-card__source">
+            <span data-lang="cs">Google Recenze</span>
+            <span data-lang="en" style="display:none;">Google Reviews</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="text-center mt--lg">
+        <p class="muted">
+          <span data-lang="cs">Průměrné hodnocení: <strong>4.8 / 5 hvězd</strong> (326 recenzí)</span>
+          <span data-lang="en" style="display:none;">Average rating: <strong>4.8 / 5 stars</strong> (326 reviews)</span>
+        </p>
+        <a href="https://www.google.com/search?q=aurelia+restaurace+most+recenze" target="_blank" rel="noopener" class="btn btn--ghost">
+          <span data-lang="cs">Přejít na Google Recenze</span>
+          <span data-lang="en" style="display:none;">Go to Google Reviews</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section section--alt" id="faq">
+    <div class="container">
+      <div class="section__head">
+        <h2>
+          <span data-lang="cs">Často kladené otázky</span>
+          <span data-lang="en" style="display:none;">Frequently asked questions</span>
+        </h2>
+      </div>
+
+      <div class="faq">
+
+        <div class="faq-item">
+          <button class="faq-item__btn" aria-expanded="false">
+            <span>
+              <span data-lang="cs">Přijímáte rezervace skupin?</span>
+              <span data-lang="en" style="display:none;">Do you accept group reservations?</span>
+            </span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__content" hidden>
+            <p>
+              <span data-lang="cs">Ano! Skupiny od 8 osob lze rezervovat zvlášť. Kontaktujte nás prosím na <a href="tel:+420774409092">+420 774 409 092</a> nebo <a href="mailto:rezervace@aurelia.cz">rezervace@aurelia.cz</a> pro speciální nabídku.</span>
+              <span data-lang="en" style="display:none;">Yes! Groups of 8+ can be reserved separately. Please contact us at <a href="tel:+420774409092">+420 774 409 092</a> or <a href="mailto:rezervace@aurelia.cz">rezervace@aurelia.cz</a> for a special offer.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__btn" aria-expanded="false">
+            <span>
+              <span data-lang="cs">Jste bez lepku? Máte vegetariánské možnosti?</span>
+              <span data-lang="en" style="display:none;">Do you offer gluten-free or vegetarian options?</span>
+            </span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__content" hidden>
+            <p>
+              <span data-lang="cs">Máme označená jídla bez lepku (GF) a vegetariánská jídla. Všechny alergeny jsou dostupné na vyžádání u obsluhy. Informujte nás prosím při objednávce.</span>
+              <span data-lang="en" style="display:none;">We mark gluten-free (GF) and vegetarian dishes. All allergens are available on request from staff. Please let us know when ordering.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__btn" aria-expanded="false">
+            <span>
+              <span data-lang="cs">Doručujete jídlo domů?</span>
+              <span data-lang="en" style="display:none;">Do you deliver food?</span>
+            </span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__content" hidden>
+            <p>
+              <span data-lang="cs">V tuto chvíli nabízíme pouze rezervace a stravování v restauraci. Přináší nám totiž radost vidět vaše spokojenost tváří v tvář!</span>
+              <span data-lang="en" style="display:none;">At the moment we offer reservations and dining in the restaurant only. We love seeing your smiles in person!</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__btn" aria-expanded="false">
+            <span>
+              <span data-lang="cs">Jaké máte parkovací místa?</span>
+              <span data-lang="en" style="display:none;">What parking options do you have?</span>
+            </span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__content" hidden>
+            <p>
+              <span data-lang="cs">Máme vlastní parkoviště v přední části budovy pro všechny hosty zdarma. V okolí jsou také veřejná parkovací místa.</span>
+              <span data-lang="en" style="display:none;">We have free parking for guests in front of the building. There are also public parking spots nearby.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-item__btn" aria-expanded="false">
+            <span>
+              <span data-lang="cs">Pořádáte nějaké speciální akce?</span>
+              <span data-lang="en" style="display:none;">Do you host special events?</span>
+            </span>
+            <span class="faq-item__icon">+</span>
+          </button>
+          <div class="faq-item__content" hidden>
+            <p>
+              <span data-lang="cs">Ano! Pořádáme degustační večery, firemní akce a oslav. Napište nám na <a href="mailto:info@aurelia.cz">info@aurelia.cz</a> s vaší představou.</span>
+              <span data-lang="en" style="display:none;">Yes! We host tasting evenings, corporate events, and celebrations. Email us at <a href="mailto:info@aurelia.cz">info@aurelia.cz</a> with your idea.</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="section" id="newsletter">
+    <div class="container">
+      <div class="newsletter">
+        <div class="newsletter__content">
+          <h2>
+            <span data-lang="cs">Chcete být v obraze?</span>
+            <span data-lang="en" style="display:none;">Want to stay in the loop?</span>
+          </h2>
+          <p>
+            <span data-lang="cs">Přihlaste se k našemu newsletteru a dostávejte informace o novinkách v menu, speciálech a exkluzivních nabídkách přímo do vaší emailové schránky.</span>
+            <span data-lang="en" style="display:none;">Subscribe to our newsletter and get updates about new dishes, specials, and exclusive offers straight to your inbox.</span>
+          </p>
+          
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <div class="newsletter-form__input-group">
+              <input 
+                type="email" 
+                name="newsletter_email" 
+                placeholder="Váš e-mail" 
+                data-placeholder-cs="Váš e-mail"
+                data-placeholder-en="Your email"
+                required 
+                aria-label="E-mailová adresa pro newsletter"
+                data-aria-label-cs="E-mailová adresa pro newsletter"
+                data-aria-label-en="Newsletter email address"
+              />
+              <button class="btn btn--primary" type="submit">
+                <span data-lang="cs">Přihlásit se</span>
+                <span data-lang="en" style="display:none;">Subscribe</span>
+              </button>
+            </div>
+            <p class="muted small">
+              <span data-lang="cs">Nebudeme vám posílat spam, slibujeme! 🤝</span>
+              <span data-lang="en" style="display:none;">We won’t spam you, we promise! 🤝</span>
+            </p>
+            <p class="form__hint" id="newsletterHint" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="newsletter__badge">
+          <div class="newsletter__icon">📧</div>
+          <div class="newsletter__text">
+            <strong>
+              <span data-lang="cs">Už 500+ sledujících</span>
+              <span data-lang="en" style="display:none;">500+ subscribers</span>
+            </strong>
+            <small>
+              <span data-lang="cs">Připojte se k našemu komunitě</span>
+              <span data-lang="en" style="display:none;">Join our community</span>
+            </small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation -->
+  <section class="section" id="rezervace">
+    <div class="container">
+      <div class="section__head">
+        <h2>
+          <span data-lang="cs">Rezervace</span>
+          <span data-lang="en" style="display:none;">Reservation</span>
+        </h2>
+      </div>
+
+      <div class="reservation">
+        <form class="card form" id="reservationForm" novalidate>
+          <div class="form__grid">
+            <label>
+              <span data-lang="cs">Jméno a příjmení</span>
+              <span data-lang="en" style="display:none;">Full name</span>
+              <input type="text" name="name" placeholder="Např. Roman Perkner" data-placeholder-cs="Např. Roman Perkner" data-placeholder-en="e.g. John Smith" required minlength="3" />
+            </label>
+
+            <label>
+              <span data-lang="cs">Telefon</span>
+              <span data-lang="en" style="display:none;">Phone</span>
+              <input type="tel" name="phone" placeholder="+420 774 409 092" data-placeholder-cs="+420 774 409 092" data-placeholder-en="+420 774 409 092" required />
+            </label>
+
+            <label>
+              <span data-lang="cs">E-mail</span>
+              <span data-lang="en" style="display:none;">Email</span>
+              <input type="email" name="email" placeholder="roman@email.cz" data-placeholder-cs="roman@email.cz" data-placeholder-en="john@email.com" required />
+            </label>
+
+            <label>
+              <span data-lang="cs">Počet osob</span>
+              <span data-lang="en" style="display:none;">Guests</span>
+              <input type="number" name="guests" min="1" max="20" value="2" required />
+            </label>
+
+            <label>
+              <span data-lang="cs">Datum</span>
+              <span data-lang="en" style="display:none;">Date</span>
+              <input type="date" name="date" required />
+            </label>
+
+            <label>
+              <span data-lang="cs">Čas</span>
+              <span data-lang="en" style="display:none;">Time</span>
+              <input type="time" name="time" required />
+            </label>
+
+            <label class="span2">
+              <span data-lang="cs">Poznámka (volitelné)</span>
+              <span data-lang="en" style="display:none;">Note (optional)</span>
+              <textarea name="note" rows="4" placeholder="Alergie, dětská židlička, narozeniny…" data-placeholder-cs="Alergie, dětská židlička, narozeniny…" data-placeholder-en="Allergies, kids chair, birthday…"></textarea>
+            </label>
+          </div>
+
+          <div class="form__actions">
+            <button class="btn btn--primary" type="submit">
+              <span data-lang="cs">✓ Zarezervovat stůl</span>
+              <span data-lang="en" style="display:none;">✓ Reserve a table</span>
+            </button>
+          </div>
+
+          <p class="form__hint" id="formHint" role="status" aria-live="polite" style="margin-top: 12px;">
+            <span data-lang="cs">Ozveme se vám s potvrzením rezervace během 2 hodin.</span>
+            <span data-lang="en" style="display:none;">We’ll confirm your reservation within 2 hours.</span>
+          </p>
+        </form>
+
+        <aside class="card info">
+          <h3>
+            <span data-lang="cs">Otevírací doba</span>
+            <span data-lang="en" style="display:none;">Opening hours</span>
+          </h3>
+          <div class="hours">
+            <div>
+              <span>
+                <span data-lang="cs">Po–Pá</span>
+                <span data-lang="en" style="display:none;">Mon–Fri</span>
+              </span>
+              <span>11:00–22:00</span>
+            </div>
+            <div>
+              <span>
+                <span data-lang="cs">So</span>
+                <span data-lang="en" style="display:none;">Sat</span>
+              </span>
+              <span>12:00–23:00</span>
+            </div>
+            <div>
+              <span>
+                <span data-lang="cs">Ne</span>
+                <span data-lang="en" style="display:none;">Sun</span>
+              </span>
+              <span>12:00–21:00</span>
+            </div>
+          </div>
+
+          <hr class="hr" />
+
+          <h3>
+            <span data-lang="cs">Kontakt</span>
+            <span data-lang="en" style="display:none;">Contact</span>
+          </h3>
+          <p class="muted">
+            <span data-lang="cs">Rezervace také telefonicky:</span>
+            <span data-lang="en" style="display:none;">Reservations by phone:</span>
+          </p>
+          <p><strong>+420 777 123 456</strong></p>
+          <p class="muted">
+            <span data-lang="cs">Nebo e-mailem:</span>
+            <span data-lang="en" style="display:none;">Or by email:</span>
+          </p>
+          <p><strong>rezervace@aurelia.cz</strong></p>
+
+          <div class="pill mt">
+            <span data-lang="cs">Doporučení: Rezervuj alespoň 2 hodiny dopředu.</span>
+            <span data-lang="en" style="display:none;">Tip: Reserve at least 2 hours in advance.</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section--alt" id="kontakt">
+    <div class="container">
+      <div class="section__head">
+        <h2>
+          <span data-lang="cs">Kontakt</span>
+          <span data-lang="en" style="display:none;">Contact</span>
+        </h2>
+      </div>
+
+      <div class="contact">
+        <div class="card contact__left">
+          <h3>
+            <span data-lang="cs">Restaurace Aurelia</span>
+            <span data-lang="en" style="display:none;">Aurelia Restaurant</span>
+          </h3>
+          <p class="muted">
+            <span data-lang="cs">Hradní 577, 434 01 Most 9</span>
+            <span data-lang="en" style="display:none;">Hradní 577, 434 01 Most 9</span>
+          </p>
+
+          <div class="contact__grid">
+            <div>
+              <span class="label">
+                <span data-lang="cs">Telefon</span>
+                <span data-lang="en" style="display:none;">Phone</span>
+              </span>
+              <strong>+420 774 409 092</strong>
+            </div>
+            <div>
+              <span class="label">
+                <span data-lang="cs">E-mail</span>
+                <span data-lang="en" style="display:none;">Email</span>
+              </span>
+              <strong>info@aurelia.cz</strong>
+            </div>
+            <div>
+              <span class="label">
+                <span data-lang="cs">Instagram</span>
+                <span data-lang="en" style="display:none;">Instagram</span>
+              </span>
+              <strong>@aurelia.rest</strong>
+            </div>
+            <div>
+              <span class="label">
+                <span data-lang="cs">Facebook</span>
+                <span data-lang="en" style="display:none;">Facebook</span>
+              </span>
+              <strong>Restaurace Aurelia</strong>
+            </div>
+            <div>
+              <span class="label">
+                <span data-lang="cs">Otevírací doba</span>
+                <span data-lang="en" style="display:none;">Opening hours</span>
+              </span>
+              <strong>
+                <span data-lang="cs">Po–Pá 11–22 · So 12–23 · Ne 12–21</span>
+                <span data-lang="en" style="display:none;">Mon–Fri 11–22 · Sat 12–23 · Sun 12–21</span>
+              </strong>
+            </div>
+            <div>
+              <span class="label">
+                <span data-lang="cs">Navigace</span>
+                <span data-lang="en" style="display:none;">Directions</span>
+              </span>
+              <strong>
+                <a href="https://www.google.com/maps?q=50.5205,13.6334" target="_blank" rel="noopener">
+                  <span data-lang="cs">Trasa na mapě</span>
+                  <span data-lang="en" style="display:none;">Open in maps</span>
+                </a>
+              </strong>
+            </div>
+          </div>
+
+          <hr class="hr" />
+
+          <h3>
+            <span data-lang="cs">Rychlá zpráva</span>
+            <span data-lang="en" style="display:none;">Quick message</span>
+          </h3>
+          <form class="form" id="contactForm" novalidate>
+            <label>
+              <span data-lang="cs">Vaše jméno</span>
+              <span data-lang="en" style="display:none;">Your name</span>
+              <input type="text" name="cname" required minlength="2" placeholder="Jméno" data-placeholder-cs="Jméno" data-placeholder-en="Name" />
+            </label>
+            <label>
+              <span data-lang="cs">E-mail</span>
+              <span data-lang="en" style="display:none;">Email</span>
+              <input type="email" name="cemail" required placeholder="email@domena.cz" data-placeholder-cs="email@domena.cz" data-placeholder-en="email@domain.com" />
+            </label>
+            <label>
+              <span data-lang="cs">Zpráva</span>
+              <span data-lang="en" style="display:none;">Message</span>
+              <textarea name="cmsg" rows="4" required minlength="10" placeholder="Dobrý den, chtěl bych se zeptat…" data-placeholder-cs="Dobrý den, chtěl bych se zeptat…" data-placeholder-en="Hello, I would like to ask…"></textarea>
+            </label>
+            <button class="btn btn--primary" type="submit">
+              <span data-lang="cs">Odeslat zprávu</span>
+              <span data-lang="en" style="display:none;">Send message</span>
+            </button>
+            <p class="form__hint" id="contactHint" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <div class="card contact__map">
+          <iframe
+            title="Mapa - Restaurace Aurelia"
+            data-title-cs="Mapa - Restaurace Aurelia"
+            data-title-en="Map - Aurelia Restaurant"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=50.5205,13.6334&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__col footer__col--brand">
+          <div class="footer__brand">
+            <span class="footer__logo">A</span>
+            <div>
+              <strong>AURELIA</strong>
+              <small>
+                <span data-lang="cs">Moderní kuchyně</span>
+                <span data-lang="en" style="display:none;">Modern cuisine</span>
+              </small>
+            </div>
+          </div>
+          <p class="footer__desc">
+            <span data-lang="cs">Restaurace v srdci Mostu s výhledem na Hrad Hněvín. Nabízíme moderní evropskou kuchyni s důrazem na kvalitní suroviny.</span>
+            <span data-lang="en" style="display:none;">A restaurant in the heart of Most with a view of Hněvín Castle. We offer modern European cuisine with a focus on quality ingredients.</span>
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4>
+            <span data-lang="cs">Navigace</span>
+            <span data-lang="en" style="display:none;">Navigation</span>
+          </h4>
+          <ul>
+            <li><a href="#o-nas"><span data-lang="cs">O nás</span><span data-lang="en" style="display:none;">About us</span></a></li>
+            <li><a href="#menu"><span data-lang="cs">Menu</span><span data-lang="en" style="display:none;">Menu</span></a></li>
+            <li><a href="#denni"><span data-lang="cs">Denní nabídka</span><span data-lang="en" style="display:none;">Daily offer</span></a></li>
+            <li><a href="#galerie"><span data-lang="cs">Galerie</span><span data-lang="en" style="display:none;">Gallery</span></a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>
+            <span data-lang="cs">Kontakt</span>
+            <span data-lang="en" style="display:none;">Contact</span>
+          </h4>
+          <ul>
+            <li>
+              <span data-lang="cs">📍 Hradní 577, 434 01 Most</span>
+              <span data-lang="en" style="display:none;">📍 Hradní 577, 434 01 Most</span>
+            </li>
+            <li>📞 <a href="tel:+420774409092">+420 774 409 092</a></li>
+            <li>✉️ <a href="mailto:info@aurelia.cz">info@aurelia.cz</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h4>
+            <span data-lang="cs">Sledujte nás</span>
+            <span data-lang="en" style="display:none;">Follow us</span>
+          </h4>
+          <div class="footer__social">
+            <a href="https://www.instagram.com/aurelia.rest" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a href="https://www.facebook.com/aurelia.rest" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+            </a>
+          </div>
+          <a href="#rezervace" class="btn btn--primary" style="margin-top: 16px; display: inline-block;">
+            <span data-lang="cs">Rezervovat stůl</span>
+            <span data-lang="en" style="display:none;">Reserve a table</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>
+          <span data-lang="cs">© <span id="year"></span> Restaurace Aurelia. Všechna práva vyhrazena.</span>
+          <span data-lang="en" style="display:none;">© <span id="year"></span> Aurelia Restaurant. All rights reserved.</span>
+        </p>
+        <div class="footer__links">
+          <a href="#ochrana-osobnich-udaju">
+            <span data-lang="cs">Ochrana údajů</span>
+            <span data-lang="en" style="display:none;">Privacy</span>
+          </a>
+          <a href="#obchodni-podminky">
+            <span data-lang="cs">Obchodní podmínky</span>
+            <span data-lang="en" style="display:none;">Terms</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <button class="toTop" id="toTop" aria-label="Zpět nahoru" data-aria-label-cs="Zpět nahoru" data-aria-label-en="Back to top">↑</button>
+
+  <!-- Shopping Cart Modal -->
+  <div class="cart-modal" id="cartModal" aria-hidden="true" role="dialog" aria-labelledby="cartTitle">
+    <div class="cart-modal__content">
+      <div class="cart-modal__header">
+        <h2 id="cartTitle">
+          <span data-lang="cs">Váš nákupní košík</span>
+          <span data-lang="en" style="display:none;">Your cart</span>
+        </h2>
+        <button class="cart-modal__close" id="cartClose" aria-label="Zavřít košík" data-aria-label-cs="Zavřít košík" data-aria-label-en="Close cart">✕</button>
+      </div>
+
+      <div class="cart-modal__body">
+        <div class="cart-items" id="cartItems">
+          <div class="cart-empty">
+            <p>
+              <span data-lang="cs">Váš košík je prázdný</span>
+              <span data-lang="en" style="display:none;">Your cart is empty</span>
+            </p>
+            <p class="muted">
+              <span data-lang="cs">Začněte přidáváním jídel z menu</span>
+              <span data-lang="en" style="display:none;">Start by adding items from the menu</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cart-modal__footer">
+        <div class="cart-summary">
+          <div class="cart-total">
+            <span>
+              <span data-lang="cs">Celkem:</span>
+              <span data-lang="en" style="display:none;">Total:</span>
+            </span>
+            <strong id="cartTotal">0 Kč</strong>
+          </div>
+          <button class="btn btn--primary" id="checkoutBtn">
+            <span data-lang="cs">Objednat</span>
+            <span data-lang="en" style="display:none;">Checkout</span>
+          </button>
+          <button class="btn btn--ghost" id="cartCloseBtn">
+            <span data-lang="cs">Pokračovat v nákupu</span>
+            <span data-lang="en" style="display:none;">Continue shopping</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cookie Consent Banner -->
+  <div class="cookieBanner" id="cookieBanner" role="dialog" aria-live="polite" aria-label="Souhlas s cookies" data-aria-label-cs="Souhlas s cookies" data-aria-label-en="Cookie consent">
+    <div class="cookieBanner__content">
+      <div class="cookieBanner__text">
+        <strong>
+          <span data-lang="cs">🍪 Používáme cookies</span>
+          <span data-lang="en" style="display:none;">🍪 We use cookies</span>
+        </strong>
+        <p>
+          <span data-lang="cs">Tento web používá cookies pro zlepšení uživatelské zkušenosti a analytické účely. Kliknutím na "Přijmout vše" souhlasíte s jejich používáním.</span>
+          <span data-lang="en" style="display:none;">This website uses cookies to improve user experience and for analytics. By clicking "Accept all" you agree to their use.</span>
+        </p>
+      </div>
+      <div class="cookieBanner__actions">
+        <button class="btn btn--ghost btn--sm" id="cookieReject">
+          <span data-lang="cs">Odmítnout</span>
+          <span data-lang="en" style="display:none;">Decline</span>
+        </button>
+        <button class="btn btn--primary btn--sm" id="cookieAccept">
+          <span data-lang="cs">Přijmout vše</span>
+          <span data-lang="en" style="display:none;">Accept all</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Desktop Sticky CTA -->
+  <div class="desktopCta" id="desktopCta" aria-label="Rezervuj stůl" data-aria-label-cs="Rezervuj stůl" data-aria-label-en="Reserve a table">
+    <button class="desktopCta__btn" onclick="document.getElementById('reservationForm').scrollIntoView({behavior: 'smooth'})">
+      <span data-lang="cs">📍 Rezervovat stůl</span>
+      <span data-lang="en" style="display:none;">📍 Reserve a table</span>
+    </button>
+  </div>
+
+  <script>
+    // Desktop Sticky CTA - zobrazit po scrollu
+    const desktopCta = document.getElementById('desktopCta');
+    const reservationSection = document.getElementById('rezervace');
+    
+    window.addEventListener('scroll', () => {
+      const sectionTop = reservationSection?.offsetTop || 0;
+      const scrollTop = window.scrollY;
+      
+      if (scrollTop < sectionTop - 500) {
+        document.body.classList.add('show-desktop-cta');
+      } else {
+        document.body.classList.remove('show-desktop-cta');
+      }
+    });
+  </script>
+
+  <script src="script.js?v=2025013101" defer></script>
+  
+  <!-- Debug Helper (pouze pro development - odstraň v produkci) -->
+  <!-- <script src="debug.js" defer></script> -->
+  
+  <!-- Service Worker Registration -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('/sw.js')
+          .then(reg => console.log('Service Worker registered'))
+          .catch(err => console.log('Service Worker registration failed', err));
+      });
+    }
+  </script>
+</body>
+</html>
